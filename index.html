@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RallyLedger · Club night, sorted</title>
+<meta name="description" content="RallyLedger runs pickleball ladders, socials and tournaments from one app: check-in, fair draws, paper or phone scoring, live courts and standings that keep themselves.">
+<meta name="theme-color" content="#0E2A3B">
+<meta property="og:title" content="RallyLedger: club night, sorted">
+<meta property="og:description" content="One app to run pickleball club nights. Less admin for organisers, more court time for players.">
+<meta property="og:image" content="assets/img/desk.webp">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css">
+<script src="assets/js/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- ===================== Toolbar ===================== -->
+<header class="bar" data-bar>
+  <div class="bar__inner">
+    <a class="brand" href="#top" aria-label="RallyLedger, back to top">
+      <svg class="brand__mark" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46" fill="#C8F031"/><g fill="#0E2A3B"><circle cx="38" cy="26" r="7"/><circle cx="38" cy="38" r="7"/><circle cx="38" cy="50" r="7"/><circle cx="38" cy="62" r="7"/><circle cx="38" cy="74" r="7"/><circle cx="50" cy="74" r="7"/><circle cx="62" cy="74" r="7"/></g></svg>
+      <span class="brand__text"><span class="brand__by">Locar Pickle Systems</span><span class="brand__name">RallyLedger</span></span>
+    </a>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="#organisers" data-nav>Organisers</a>
+      <a href="#paper" data-nav>Paper scoring</a>
+      <a href="#players" data-nav>Players</a>
+      <a href="#features" data-nav>Features</a>
+      <a class="nav__cta btn btn--lime" href="#contact">Get in touch</a>
+    </nav>
+    <button class="menu-btn" type="button" aria-controls="site-nav" aria-expanded="false" data-menu>
+      <span class="menu-btn__lines" aria-hidden="true"></span><span class="sr">Menu</span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ===================== Hero: a court, with the app standing on it ===================== -->
+<section class="hero" id="top">
+  <div class="hero__inner">
+    <div class="hero__copy">
+      <h1 class="hero__title">Club night, sorted.</h1>
+      <p class="hero__lede">One app to run pickleball ladders, socials and tournaments. Less admin for organisers, more court time for players.</p>
+      <div class="hero__actions">
+        <a class="btn btn--lime" href="#organisers">See how it works</a>
+        <a class="btn btn--ghost" href="#contact">Get in touch</a>
+      </div>
+    </div>
+    <div class="hero__stage" aria-hidden="true">
+      <div class="court">
+        <svg class="court__lines" viewBox="0 0 440 200" preserveAspectRatio="xMidYMid meet">
+          <rect class="ln" pathLength="1" x="2" y="2" width="436" height="196" rx="2"/>
+          <line class="ln ln--net" pathLength="1" x1="220" y1="-14" x2="220" y2="214"/>
+          <line class="ln" pathLength="1" x1="150" y1="2" x2="150" y2="198"/>
+          <line class="ln" pathLength="1" x1="290" y1="2" x2="290" y2="198"/>
+          <line class="ln" pathLength="1" x1="2" y1="100" x2="150" y2="100"/>
+          <line class="ln" pathLength="1" x1="290" y1="100" x2="438" y2="100"/>
+        </svg>
+      </div>
+      <img class="hero__phone hero__phone--a" src="assets/img/phone-courts.webp" width="640" height="1385" alt="">
+      <img class="hero__phone hero__phone--b" src="assets/img/phone-night.webp" width="640" height="1385" alt="">
+      <span class="ball" ></span>
+    </div>
+  </div>
+  <p class="sr">The RallyLedger app on two phones: the live court map, and one player’s night with partners and results.</p>
+</section>
+
+<!-- ===================== Problems ===================== -->
+<section class="problems" aria-labelledby="problems-title">
+  <div class="wrap problems__grid">
+    <div class="problems__head">
+      <h2 class="h2" id="problems-title">Sound familiar?</h2>
+      <p class="muted">Most clubs run their nights on paper, a whiteboard and someone’s spreadsheet. It works, until it doesn’t.</p>
+    </div>
+    <ol class="pairs">
+      <li class="pair">
+        <p class="pair__pain">Clipboards, a whiteboard and a spreadsheet at home.</p>
+        <p class="pair__fix">Check-in, draws and scores live in one app, on any device.</p>
+      </li>
+      <li class="pair">
+        <p class="pair__pain">“Didn’t we just play together?”</p>
+        <p class="pair__fix">Partners rotate fairly, and you can show everyone the proof.</p>
+      </li>
+      <li class="pair">
+        <p class="pair__pain">Chasing scores at the end of the night.</p>
+        <p class="pair__fix">Scores go straight in, or get scanned off paper in seconds.</p>
+      </li>
+      <li class="pair">
+        <p class="pair__pain">“Which court am I on, and who’s next?”</p>
+        <p class="pair__fix">Players see their court, partner and round on their phone.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ===================== Organisers: tabbed showcase ===================== -->
+<section class="org" id="organisers" aria-labelledby="org-title">
+  <div class="wrap">
+    <div class="org__head">
+      <h2 class="h2" id="org-title">Built for the person at the desk</h2>
+      <p class="muted">Everything the organiser needs on the night, in the order they need it.</p>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Organiser features" data-tabs>
+      <button class="tab" role="tab" id="tab-desk" aria-controls="panel-desk" aria-selected="true">Session Desk</button>
+      <button class="tab" role="tab" id="tab-draws" aria-controls="panel-draws" aria-selected="false" tabindex="-1">Fair draws</button>
+      <button class="tab" role="tab" id="tab-standings" aria-controls="panel-standings" aria-selected="false" tabindex="-1">Standings</button>
+    </div>
+
+    <div class="panel" role="tabpanel" id="panel-desk" aria-labelledby="tab-desk">
+      <div class="panel__copy">
+        <h3 class="h3">Run the whole night from one screen</h3>
+        <ul class="ticks">
+          <li>Tick players in as they arrive. The draw builds itself.</li>
+          <li>A colour-coded court map shows every court and round.</li>
+          <li>Enter a score and the standings update on the spot.</li>
+          <li>Works on a laptop at the desk or a phone courtside.</li>
+        </ul>
+      </div>
+      <figure class="shot"><img src="assets/img/desk.webp" width="1400" height="1537" loading="lazy" alt="The Session Desk: the locked draw, a live court map for round 6, and match cards for entering scores."></figure>
+    </div>
+
+    <div class="panel" role="tabpanel" id="panel-draws" aria-labelledby="tab-draws" hidden>
+      <div class="panel__copy">
+        <h3 class="h3">Fair draws you can show your members</h3>
+        <ul class="ticks">
+          <li>Partners rotate so people play with as many others as possible.</li>
+          <li>Repeat partners and sit-outs are flagged before play starts.</li>
+          <li>One grid answers “why am I always with him?”</li>
+        </ul>
+      </div>
+      <figure class="shot"><img src="assets/img/draw.webp" width="1400" height="1312" loading="lazy" alt="The partner grid: every pair in the division partners exactly once, with no repeats."></figure>
+    </div>
+
+    <div class="panel" role="tabpanel" id="panel-standings" aria-labelledby="tab-standings" hidden>
+      <div class="panel__copy">
+        <h3 class="h3">Standings that keep themselves</h3>
+        <ul class="ticks">
+          <li>Rank by finish points, or by a rating just for this tournament.</li>
+          <li>Fair rules for missed weeks, like counting your best results.</li>
+          <li>Divisions with promotions you approve, never by surprise.</li>
+          <li>Finals brackets built straight from the ladder.</li>
+        </ul>
+      </div>
+      <figure class="shot"><img src="assets/img/standings.webp" width="1400" height="1362" loading="lazy" alt="The Standings page: the live round, the season leader and the standings table."></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== Paper scoring ===================== -->
+<section class="paper" id="paper" aria-labelledby="paper-title">
+  <div class="wrap">
+    <div class="paper__head">
+      <h2 class="h2" id="paper-title">No laptop on court? Use paper.</h2>
+      <p class="paper__lede">Not every club wants phones out between points. Print a score sheet, let players shade bubbles, and read the whole sheet with one photo.</p>
+    </div>
+
+    <ol class="steps" data-steps>
+      <li class="step">
+        <span class="step__num" aria-hidden="true">1</span>
+        <img class="step__img step__img--sheet" src="assets/img/sheet-photo.webp" width="900" height="1200" loading="lazy" alt="A printed Division 1 score sheet with shaded score bubbles, on a table.">
+        <h3 class="step__title">Print a sheet per division</h3>
+        <p class="step__text">Players shade one bubble for each score. Over 15? There’s a bubble for that.</p>
+      </li>
+      <li class="step">
+        <span class="step__num" aria-hidden="true">2</span>
+        <img class="step__img step__img--phone" src="assets/img/phone-scan-overlay.webp" width="640" height="1385" loading="lazy" alt="The Scan sheet screen on a phone, with green rings on every bubble it counted.">
+        <h3 class="step__title">Snap a photo</h3>
+        <p class="step__text">The phone reads every bubble on the spot. No internet needed.</p>
+      </li>
+      <li class="step">
+        <span class="step__num" aria-hidden="true">3</span>
+        <img class="step__img step__img--phone" src="assets/img/phone-scan1.webp" width="640" height="1385" loading="lazy" alt="The review list on a phone: each match with its scores filled in and ticked to save.">
+        <h3 class="step__title">Check and save</h3>
+        <p class="step__text">Scores land in the standings straight away.</p>
+      </li>
+    </ol>
+
+    <div class="check">
+      <div class="check__copy">
+        <h3 class="h3">It reads every score. You stay in charge.</h3>
+        <ul class="ticks ticks--dark">
+          <li>Shows exactly which bubbles it counted.</li>
+          <li>Flags blanks, double marks and scores over 15 for a quick fix.</li>
+          <li>Won’t put scores on the wrong session or an old draw.</li>
+          <li>Nothing is saved until you tap Save.</li>
+        </ul>
+      </div>
+      <img class="check__phone" src="assets/img/phone-scan2.webp" width="640" height="1385" loading="lazy" alt="A match flagged in amber because a player shaded the 16+ bubble, asking the organiser to type the score in.">
+    </div>
+  </div>
+</section>
+
+<!-- ===================== Players ===================== -->
+<section class="players" id="players" aria-labelledby="players-title">
+  <div class="wrap">
+    <div class="players__head">
+      <h2 class="h2" id="players-title">Everything players need, in their pocket</h2>
+      <p>No more crowding the desk. Players follow the night on their own phone.</p>
+    </div>
+    <ul class="phones" tabindex="0" aria-label="Player screens">
+      <li class="phones__item">
+        <img src="assets/img/phone-courts.webp" width="640" height="1385" loading="lazy" alt="The live court map on a phone, showing who is on each court in round 6.">
+        <h3>Live courts</h3>
+        <p>See where you’re playing and who’s on now.</p>
+      </li>
+      <li class="phones__item">
+        <img src="assets/img/phone-night.webp" width="640" height="1385" loading="lazy" alt="My Night on a phone: partner, opponents and result for each round.">
+        <h3>My Night</h3>
+        <p>Every round’s partner, opponents and result.</p>
+      </li>
+      <li class="phones__item">
+        <img src="assets/img/phone-portal.webp" width="640" height="1385" loading="lazy" alt="The Player Portal on a phone: rank, points, win rate and Club Rating.">
+        <h3>Player Portal</h3>
+        <p>Your rank, record and Club Rating, any time.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===================== Features ===================== -->
+<section class="features" id="features" aria-labelledby="features-title">
+  <div class="wrap">
+    <h2 class="h2" id="features-title">Everything in one place</h2>
+    <dl class="flist">
+      <div><dt>Session Desk</dt><dd>Check players in, draw the rounds and enter scores.</dd></div>
+      <div><dt>Fair draws</dt><dd>See who partners whom, with repeats and sit-outs flagged.</dd></div>
+      <div><dt>Paper or phone</dt><dd>Print score sheets, then scan them with a phone. Works offline.</dd></div>
+      <div><dt>Live courts</dt><dd>A live court map, and each player’s night: partners, courts, scores.</dd></div>
+      <div><dt>Your standings</dt><dd>Rank by session finish points, or a rating just for the tournament.</dd></div>
+      <div><dt>Divisions</dt><dd>Seed by rating, colour-coded courts, and promotions you approve.</dd></div>
+      <div><dt>Finals night</dt><dd>Single or double elimination brackets, by division or open.</dd></div>
+      <div><dt>Club Ratings</dt><dd>Every match moves ratings. Players track their form and head to heads.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- ===================== Why + contact ===================== -->
+<section class="why" id="contact" aria-labelledby="why-title">
+  <div class="wrap">
+    <h2 class="h2" id="why-title">Why RallyLedger?</h2>
+    <div class="why__cols">
+      <div>
+        <h3 class="why__who">For organisers</h3>
+        <ul class="ticks ticks--dark">
+          <li>Less admin on the night</li>
+          <li>Fair draws you can show</li>
+          <li>Paper or phone, your choice</li>
+          <li>Standings that update themselves</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="why__who">For players</h3>
+        <ul class="ticks ticks--dark">
+          <li>Know your court and partner</li>
+          <li>See results as they happen</li>
+          <li>Track your rank and rating</li>
+          <li>More time playing, less waiting</li>
+        </ul>
+      </div>
+    </div>
+    <div class="why__cta">
+      <p>Want RallyLedger at your club?</p>
+      <a class="btn btn--lime btn--big" href="mailto:carlo.espartero@gmail.com?subject=RallyLedger%20for%20our%20club">Email us</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__inner">
+    <p class="foot__brand">
+      <svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46" fill="#C8F031"/><g fill="#0E2A3B"><circle cx="38" cy="26" r="7"/><circle cx="38" cy="38" r="7"/><circle cx="38" cy="50" r="7"/><circle cx="38" cy="62" r="7"/><circle cx="38" cy="74" r="7"/><circle cx="50" cy="74" r="7"/><circle cx="62" cy="74" r="7"/></g></svg>
+      RallyLedger by Locar Pickle Systems
+    </p>
+    <p class="foot__small">Screens shown use a made-up demo club.</p>
+  </div>
+</footer>
+</body>
+</html>

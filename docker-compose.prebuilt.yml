@@ -1,0 +1,14 @@
+# Portainer without a Git repo: copy this folder to the server first, e.g. /opt/rallyledger-site,
+# then paste this into Stacks > Add stack > Web editor. No build step needed.
+services:
+  rallyledger-site:
+    image: nginx:1.27-alpine
+    container_name: rallyledger-site
+    ports:
+      - "8085:80"
+    volumes:
+      - /opt/rallyledger-site/index.html:/usr/share/nginx/html/index.html:ro
+      - /opt/rallyledger-site/favicon.svg:/usr/share/nginx/html/favicon.svg:ro
+      - /opt/rallyledger-site/assets:/usr/share/nginx/html/assets:ro
+      - /opt/rallyledger-site/nginx.conf:/etc/nginx/conf.d/default.conf:ro
+    restart: unless-stopped

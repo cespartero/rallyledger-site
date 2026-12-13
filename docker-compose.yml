@@ -1,0 +1,8 @@
+# Portainer: Stacks > Add stack > Repository (point it at this repo), or run `docker compose up -d --build`.
+services:
+  rallyledger-site:
+    build: .
+    container_name: rallyledger-site
+    ports:
+      - "${SITE_PORT:-8085}:80"
+    restart: unless-stopped
